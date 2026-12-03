@@ -1,6 +1,6 @@
 # Beyond Classification
 ## The Clinical, Economic, and Administrative Consequences of Reclassifying Hypermobile Ehlers-Danlos Syndrome
-Gina Lyn Cox — Independent Researcher | December 3, 2026 | Draft 0.4 — evidence reconciliation pending
+Gina Lyn Cox — Independent Researcher | December 3, 2026 | Draft 0.5 — evidence reconciliation pending
 
 ## Abstract
 Diagnostic classifications serve clinical, scientific and administrative functions that need not align. This policy research framework examines how proposed changes to hEDS and HSD terminology may affect diagnostic continuity, reimbursement and access to care. It distinguishes scientific rationale, coding implementation, payer policy and actual patient outcomes. No causal financial influence or post-transition outcome is established. A longitudinal document-based evaluation is proposed.
@@ -16,7 +16,7 @@ Differences in observed expenditure between diagnostic cohorts may reflect sever
 
 ### Initial expenditure evidence
 
-Schubart et al. (2024), using 2021 commercial claims, reported adult excess costs of $21,100 for EDS and $11,600 for HSD relative to matched comparison cohorts. The descriptive $9,500 difference does not estimate savings from reclassification. Unspecified EDS accounted for 79.5% of EDS coding, limiting hEDS-specific inference. See [BC-003 appraisal](literature/BC-003-schubart-2024.md) for source, uncertainty and funding disclosures. DOI: https://doi.org/10.3389/fpubh.2024.1365712.
+Schubart et al. (2024), using 2021 commercial claims, reported adult excess costs of $21,100 for EDS and $11,600 for HSD relative to matched comparison cohorts. The descriptive $9,500 difference does not estimate savings from reclassification. Unspecified EDS accounted for 79.5% of EDS coding, limiting hEDS-specific inference. Table 5 separately reports descriptive total costs for coded hEDS and HSD: adult $36,300 versus $22,100; pediatric $27,200 versus $14,900. These are plan-eligible amounts before cost sharing and coordination of benefits, not net insurer payments or causal effects. The pediatric HSD sample count differs between Table 5 and the abstract and requires clarification. See [BC-003 appraisal](literature/BC-003-schubart-2024.md) for source, uncertainty and funding disclosures. DOI: https://doi.org/10.3389/fpubh.2024.1365712.
 
 ## Historical coding and classification
 
@@ -40,7 +40,7 @@ The supporting baseline reports describe potential differences in diagnosis plac
 Primary document-level outcome: change in explicit eligibility or documentation requirements for matched payer policies. Secondary outcomes: code availability, continuity provisions, appeals procedures and transparency of governance. Patient-level outcomes require suitable data, privacy safeguards and appropriate ethics review. No causal effect estimate is proposed from documents alone.
 
 ## Limitations
-The evidence register is incomplete. Independent retrieval attempts on December 3 for the expenditure article DOI, Society coding page and 2026 steering committee DOI were unsuccessful; earlier verification labels are provisional until the underlying sources are independently inspected. The historical comparison was reviewed as a repository report, not as an independent reading of its cited primary documents. Baseline sources and quantitative claims require independent primary-source verification. The transition is prospective; no post-transition conclusions can yet be drawn. This is a protocol-informed perspective draft, not a completed systematic review or empirical study.
+The evidence register is incomplete. Alternate indexed publisher/PMC retrieval subsequently confirmed expenditure Tables 5 and 7 and the Society coding statement. Steering Committee bibliographic metadata confirmed through NCBI MedGen; full article and remaining primary-source audits pending. The historical comparison was reviewed as a repository report, not as an independent reading of its cited primary documents. Baseline sources and quantitative claims require independent primary-source verification. The transition is prospective; no post-transition conclusions can yet be drawn. This is a protocol-informed perspective draft, not a completed systematic review or empirical study.
 
 ## Conclusion
 Diagnostic reform should be evaluated for scientific merit and administrative consequences independently. Transparent coding plans, continuity safeguards and monitoring of access are reasonable policy objectives regardless of the eventual terminology.
