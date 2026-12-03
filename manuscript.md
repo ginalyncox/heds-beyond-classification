@@ -1,6 +1,6 @@
 # Beyond Classification
 ## The Clinical, Economic, and Administrative Consequences of Reclassifying Hypermobile Ehlers-Danlos Syndrome
-Gina Lyn Cox — Independent Researcher | December 3, 2026 | Draft 0.5 — evidence reconciliation pending
+Gina Lyn Cox — Independent Researcher | December 3, 2026 | Draft 0.6 — evidence reconciliation pending
 
 ## Abstract
 Diagnostic classifications serve clinical, scientific and administrative functions that need not align. This policy research framework examines how proposed changes to hEDS and HSD terminology may affect diagnostic continuity, reimbursement and access to care. It distinguishes scientific rationale, coding implementation, payer policy and actual patient outcomes. No causal financial influence or post-transition outcome is established. A longitudinal document-based evaluation is proposed.
@@ -24,6 +24,10 @@ The repository's [historical comparison](regulatory/coding-proposals/historical-
 
 ## Diagnostic continuity and policy implementation
 Preserve historical diagnosis and criteria in research records. Track formal code proposals, adoption, effective dates and payer implementation separately. Evaluate whether existing patients face changed documentation, authorization, appeals or eligibility requirements. Do not infer actual denial rates from policy wording alone.
+
+## Scientific rationale and transition safeguards
+
+The Steering Committee abstract (Mendoza-Londono et al., 2026, https://doi.org/10.1002/ajmg.c.70056) reports three majority recommendations concerning clinical grouping, EDS taxonomy and nomenclature. These decisions are analytically distinct. The Society describes substantial clinical overlap and reports non-voting roles for its representatives; its FAQ reproduces recommendations to preserve existing diagnoses, care and historical research categories. These organizational disclosures and recommendations do not establish binding payer implementation. Clinical overlap alone does not establish shared etiology or the comparative validity of alternative names. Full article, vote details and author disclosures remain unreviewed. See [BC-008.2](governance/BC-008.2-scientific-rationale.md).
 
 ## Governance
 Evaluate publicly documented funding, advisory roles, consultation processes and conflict disclosures. A financial relationship is not itself proof of improper influence; absence of a public record is not proof of absence. Offer relevant institutions an opportunity to respond to substantive findings. Federal records requests concern agency-held documents.
