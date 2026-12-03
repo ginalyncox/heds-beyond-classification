@@ -1,0 +1,36 @@
+# Beyond Classification
+## The Clinical, Economic, and Administrative Consequences of Reclassifying Hypermobile Ehlers-Danlos Syndrome
+Gina Lyn Cox — Independent Researcher | December 3, 2026 | Draft 0.1
+
+## Abstract
+Diagnostic classifications serve clinical, scientific and administrative functions that need not align. This policy research framework examines how proposed changes to hEDS and HSD terminology may affect diagnostic continuity, reimbursement and access to care. It distinguishes scientific rationale, coding implementation, payer policy and actual patient outcomes. No causal financial influence or post-transition outcome is established. A longitudinal document-based evaluation is proposed.
+
+## Introduction
+A change in clinical nomenclature does not automatically change a billing code, a benefit contract or a patient's medical needs. Conversely, administrative implementation can produce consequences independent of scientific intent. The companion Beyond Genetics project examines biological mechanisms; this investigation examines institutional consequences.
+
+## Methods
+Use the dated research protocol and evidence register. Archive official classification statements, federal coding releases, payer policies, expenditure studies and public financial disclosures. Record retrieval and effective dates separately. Compare matched payer, plan, procedure and policy versions. Distinguish explicit diagnosis requirements from functional and medical necessity criteria. Record favorable, adverse and neutral changes, missing records and alternative explanations. No original patient-level data collected.
+
+## Economic hypotheses
+Differences in observed expenditure between diagnostic cohorts may reflect severity, comorbidities, ascertainment, utilization, insurance selection and coding practices. They do not estimate savings from relabeling identical patients. Financial incentives, documented stakeholder participation and improper influence are separate propositions requiring separate evidence.
+
+## Diagnostic continuity and policy implementation
+Preserve historical diagnosis and criteria in research records. Track formal code proposals, adoption, effective dates and payer implementation separately. Evaluate whether existing patients face changed documentation, authorization, appeals or eligibility requirements. Do not infer actual denial rates from policy wording alone.
+
+## Governance
+Evaluate publicly documented funding, advisory roles, consultation processes and conflict disclosures. A financial relationship is not itself proof of improper influence; absence of a public record is not proof of absence. Offer relevant institutions an opportunity to respond to substantive findings. Federal records requests concern agency-held documents.
+
+## Proposed outcomes
+Primary document-level outcome: change in explicit eligibility or documentation requirements for matched payer policies. Secondary outcomes: code availability, continuity provisions, appeals procedures and transparency of governance. Patient-level outcomes require suitable data, privacy safeguards and appropriate ethics review. No causal effect estimate is proposed from documents alone.
+
+## Limitations
+The evidence register is incomplete. Baseline sources and quantitative claims require independent primary-source verification. The transition is prospective; no post-transition conclusions can yet be drawn. This is a protocol-informed perspective draft, not a completed systematic review or empirical study.
+
+## Conclusion
+Diagnostic reform should be evaluated for scientific merit and administrative consequences independently. Transparent coding plans, continuity safeguards and monitoring of access are reasonable policy objectives regardless of the eventual terminology.
+
+## Declarations
+Independent research; AI-assisted drafting. No nonprofit status claimed. Funding and conflict disclosures require author confirmation before submission. Not peer reviewed.
+
+## Supporting materials
+[Protocol](research-protocol.md) | [Evidence register](evidence-register.tsv) | [Baseline](baseline/README.md)
