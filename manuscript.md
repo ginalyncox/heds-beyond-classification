@@ -1,6 +1,6 @@
 # Beyond Classification
 ## The Clinical, Economic, and Administrative Consequences of Reclassifying Hypermobile Ehlers-Danlos Syndrome
-Gina Lyn Cox — Independent Researcher | December 3, 2026 | Draft 0.3
+Gina Lyn Cox — Independent Researcher | December 3, 2026 | Draft 0.4 — evidence reconciliation pending
 
 ## Abstract
 Diagnostic classifications serve clinical, scientific and administrative functions that need not align. This policy research framework examines how proposed changes to hEDS and HSD terminology may affect diagnostic continuity, reimbursement and access to care. It distinguishes scientific rationale, coding implementation, payer policy and actual patient outcomes. No causal financial influence or post-transition outcome is established. A longitudinal document-based evaluation is proposed.
@@ -18,6 +18,10 @@ Differences in observed expenditure between diagnostic cohorts may reflect sever
 
 Schubart et al. (2024), using 2021 commercial claims, reported adult excess costs of $21,100 for EDS and $11,600 for HSD relative to matched comparison cohorts. The descriptive $9,500 difference does not estimate savings from reclassification. Unspecified EDS accounted for 79.5% of EDS coding, limiting hEDS-specific inference. See [BC-003 appraisal](literature/BC-003-schubart-2024.md) for source, uncertainty and funding disclosures. DOI: https://doi.org/10.3389/fpubh.2024.1365712.
 
+## Historical coding and classification
+
+The repository's [historical comparison](regulatory/coding-proposals/historical-classification-comparison.md) reports that the 2018 coding proposals sought to implement the 2017 nosology and explicitly identified utilization and cost analysis, registries and research recruitment as objectives. The December 2026 recommendation concerns scientific classification rather than an adopted US billing-code change. These findings are attributed to the archival research report pending independent inspection of the underlying packets and journal article. A change in identifiers could affect longitudinal ascertainment; preservation of historical codes, criteria and crosswalks should be evaluated.
+
 ## Diagnostic continuity and policy implementation
 Preserve historical diagnosis and criteria in research records. Track formal code proposals, adoption, effective dates and payer implementation separately. Evaluate whether existing patients face changed documentation, authorization, appeals or eligibility requirements. Do not infer actual denial rates from policy wording alone.
 
@@ -28,11 +32,15 @@ Evaluate publicly documented funding, advisory roles, consultation processes and
 
 The Society's [coding statement](https://www.ehlers-danlos.com/icd-codes/) identifies Avalere Health as a coding strategy partner and reports a WHO ICD-11 revision request. The work remains ongoing. Contract terms, funding and involvement in scientific decisions are not established by this disclosure. International coding proposals and US ICD-10-CM implementation must be evaluated separately. See [BC-004](governance/BC-004-coding-consultancy.md).
 
+## Preliminary payer policy framework
+
+The supporting baseline reports describe potential differences in diagnosis placement, functional eligibility, maintenance therapy and documentation across selected federal and state programs. These are candidate findings pending independent primary-source audit. Oregon's proposed concurrent benefit reform is a candidate alternative explanation for changes in access; the prespecified procedure-pairing pilot remains pending. No patient-level effect is established.
+
 ## Proposed outcomes
 Primary document-level outcome: change in explicit eligibility or documentation requirements for matched payer policies. Secondary outcomes: code availability, continuity provisions, appeals procedures and transparency of governance. Patient-level outcomes require suitable data, privacy safeguards and appropriate ethics review. No causal effect estimate is proposed from documents alone.
 
 ## Limitations
-The evidence register is incomplete. Baseline sources and quantitative claims require independent primary-source verification. The transition is prospective; no post-transition conclusions can yet be drawn. This is a protocol-informed perspective draft, not a completed systematic review or empirical study.
+The evidence register is incomplete. Independent retrieval attempts on December 3 for the expenditure article DOI, Society coding page and 2026 steering committee DOI were unsuccessful; earlier verification labels are provisional until the underlying sources are independently inspected. The historical comparison was reviewed as a repository report, not as an independent reading of its cited primary documents. Baseline sources and quantitative claims require independent primary-source verification. The transition is prospective; no post-transition conclusions can yet be drawn. This is a protocol-informed perspective draft, not a completed systematic review or empirical study.
 
 ## Conclusion
 Diagnostic reform should be evaluated for scientific merit and administrative consequences independently. Transparent coding plans, continuity safeguards and monitoring of access are reasonable policy objectives regardless of the eventual terminology.
