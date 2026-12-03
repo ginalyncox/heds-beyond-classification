@@ -1,0 +1,2 @@
+# Oregon Medicaid — candidate baseline case
+BC-006. Retrieved 2026-12-03: https://www.oregon.gov/oha/HPA/DSI-HERC/MeetingDocuments/VBBS-HERC-Materials-5-15-2025v2.pdf (packet p11). Meeting material records decision to retain M35.7 on line 651 and move it to Evaluation and Management grouping January 1, 2027 pending further review. This predates December 2026 reclassification and is a counterexample to assuming all changes reduce access. Verify final adopted benefit list and implementation before inferring coverage effects. No nationwide inference.
