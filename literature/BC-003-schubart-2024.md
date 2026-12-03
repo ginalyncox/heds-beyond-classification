@@ -1,0 +1,7 @@
+# BC-003 — Expenditure appraisal
+
+Schubart JR, Schaefer EW, Knight DRT, Mills SE, Francomano CA. Front Public Health. 2024;12:1365712. DOI: 10.3389/fpubh.2024.1365712. PMID 39022417; PMCID PMC11252068. Original article and PubMed retrieved December 3, 2026: https://pmc.ncbi.nlm.nih.gov/articles/PMC11252068/ and https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2024.1365712/full .
+
+2021 commercial claims, matched non-EDS/HSD comparators. Table 7: adult EDS n=5113, excess $21100 (95% CI $19400–22900); HSD n=4880, $11600 ($10300–12900); pediatric EDS n=1059, $17000 ($14300–19900); HSD n=2427, $11000 ($9500–12700). Adult descriptive difference $9500, not a directly estimated causal contrast. Table 3 total means $32800 and $22100 for adult EDS and HSD respectively. 79.5% of EDS coded unspecified Q79.60; subtype inference limited. Commercial convenience sample, selection and unmeasured socioeconomic confounding. Partial EDSRF funding; authors report no funder role and no commercial/financial conflict. These disclosures are not independently audited.
+
+Interpretation: supports burden in both cohorts, not hEDS-specific savings, causal effects of relabeling or influence on classification. Future study requires longitudinal patient-level utilization, payer policies and documented implementation, with suitable comparison groups and adjustment for case mix. No raw claims accessed or independent reanalysis performed.
