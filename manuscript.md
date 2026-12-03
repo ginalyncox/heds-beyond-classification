@@ -1,6 +1,6 @@
 # Beyond Classification
 ## The Clinical, Economic, and Administrative Consequences of Reclassifying Hypermobile Ehlers-Danlos Syndrome
-Gina Lyn Cox — Independent Researcher | December 3, 2026 | Draft 0.2
+Gina Lyn Cox — Independent Researcher | December 3, 2026 | Draft 0.3
 
 ## Abstract
 Diagnostic classifications serve clinical, scientific and administrative functions that need not align. This policy research framework examines how proposed changes to hEDS and HSD terminology may affect diagnostic continuity, reimbursement and access to care. It distinguishes scientific rationale, coding implementation, payer policy and actual patient outcomes. No causal financial influence or post-transition outcome is established. A longitudinal document-based evaluation is proposed.
@@ -23,6 +23,10 @@ Preserve historical diagnosis and criteria in research records. Track formal cod
 
 ## Governance
 Evaluate publicly documented funding, advisory roles, consultation processes and conflict disclosures. A financial relationship is not itself proof of improper influence; absence of a public record is not proof of absence. Offer relevant institutions an opportunity to respond to substantive findings. Federal records requests concern agency-held documents.
+
+### Coding consultancy
+
+The Society's [coding statement](https://www.ehlers-danlos.com/icd-codes/) identifies Avalere Health as a coding strategy partner and reports a WHO ICD-11 revision request. The work remains ongoing. Contract terms, funding and involvement in scientific decisions are not established by this disclosure. International coding proposals and US ICD-10-CM implementation must be evaluated separately. See [BC-004](governance/BC-004-coding-consultancy.md).
 
 ## Proposed outcomes
 Primary document-level outcome: change in explicit eligibility or documentation requirements for matched payer policies. Secondary outcomes: code availability, continuity provisions, appeals procedures and transparency of governance. Patient-level outcomes require suitable data, privacy safeguards and appropriate ethics review. No causal effect estimate is proposed from documents alone.
