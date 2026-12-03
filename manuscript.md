@@ -1,6 +1,6 @@
 # Beyond Classification
 ## The Clinical, Economic, and Administrative Consequences of Reclassifying Hypermobile Ehlers-Danlos Syndrome
-Gina Lyn Cox — Independent Researcher | December 3, 2026 | Draft 0.1
+Gina Lyn Cox — Independent Researcher | December 3, 2026 | Draft 0.2
 
 ## Abstract
 Diagnostic classifications serve clinical, scientific and administrative functions that need not align. This policy research framework examines how proposed changes to hEDS and HSD terminology may affect diagnostic continuity, reimbursement and access to care. It distinguishes scientific rationale, coding implementation, payer policy and actual patient outcomes. No causal financial influence or post-transition outcome is established. A longitudinal document-based evaluation is proposed.
@@ -13,6 +13,10 @@ Use the dated research protocol and evidence register. Archive official classifi
 
 ## Economic hypotheses
 Differences in observed expenditure between diagnostic cohorts may reflect severity, comorbidities, ascertainment, utilization, insurance selection and coding practices. They do not estimate savings from relabeling identical patients. Financial incentives, documented stakeholder participation and improper influence are separate propositions requiring separate evidence.
+
+### Initial expenditure evidence
+
+Schubart et al. (2024), using 2021 commercial claims, reported adult excess costs of $21,100 for EDS and $11,600 for HSD relative to matched comparison cohorts. The descriptive $9,500 difference does not estimate savings from reclassification. Unspecified EDS accounted for 79.5% of EDS coding, limiting hEDS-specific inference. See [BC-003 appraisal](literature/BC-003-schubart-2024.md) for source, uncertainty and funding disclosures. DOI: https://doi.org/10.3389/fpubh.2024.1365712.
 
 ## Diagnostic continuity and policy implementation
 Preserve historical diagnosis and criteria in research records. Track formal code proposals, adoption, effective dates and payer implementation separately. Evaluate whether existing patients face changed documentation, authorization, appeals or eligibility requirements. Do not infer actual denial rates from policy wording alone.
