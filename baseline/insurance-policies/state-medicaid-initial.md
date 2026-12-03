@@ -1,0 +1,11 @@
+# BC-006.3 — Initial state Medicaid appraisal
+
+Reviewed December 3, 2026. Purposive five-state sample; three states initially reviewed, California and New York pending. Source excerpts retrieved directly from official sites; full manuals and implementation files not yet audited.
+
+Iowa: DME provider manual revised April 25, 2025, pp. 1–2, https://hhs.iowa.gov/media/15905/download#page=7 and https://hhs.iowa.gov/media/15903/download#page=7 . Medicare criteria generally apply unless exceptions specified; prescription includes diagnosis and prognosis; medical necessity and expenditure reasonableness required. No explicit hEDS/HSD distinction in reviewed general provisions (category C). Managed care rules and specific code tables pending.
+
+Oregon: May 15 2025 VBBS/HERC packet p11 https://www.oregon.gov/oha/HPA/DSI-HERC/MeetingDocuments/VBBS-HERC-Materials-5-15-2025v2.pdf#page=11 . Recorded motion 8–0, one abstention, retained M35.7 on line 651 and recommended placement in Evaluation and Management group January 1 2027 pending further review. Discussion records concerns proposed diagnostic criteria could limit coverage and public comments on severity relative to hEDS. This predates December 2026 classification announcement. Actual comparative coverage of Q79.62 and M35.7 remains indeterminate (D); verify final 2027 list, procedure pairings and exceptions. Pending list index https://www.oregon.gov/oha/hpa/dsi-herc/pages/prioritized-list-pending.aspx .
+
+Texas: fee-for-service therapy handbook sections 1, 4.1, 4.6 https://www.tmhp.com/sites/default/files/microsites/provider-manuals/tmppm/html/TMPPM/2_16_PT_OT_ST_Srvs/2_16_PT_OT_ST_Srvs.htm ; January 2026 archived handbook https://www.tmhp.com/sites/default/files/file-library/resources/provider-manuals/tmppm/pdf-chapters/2026/2026-01-january/2_16_pt_ot_st_srvs.pdf#page=11 corroborates age restriction in maintenance frequency provision (20 and younger). No explicit hEDS/HSD distinction in reviewed provisions; do not infer blanket adult exclusion or managed-care equivalence. Current manual index https://www.tmhp.com/resources/provider-manuals/tmppm updated November 30 2026. 
+
+No patient-level outcomes, causal attribution or exhaustive code search. Next: California and New York, Oregon final implementation and paired diagnosis/procedure coverage, historical and managed-care versions.
