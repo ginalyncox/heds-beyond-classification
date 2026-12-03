@@ -35,8 +35,9 @@ Retrieved 2026-12-03.
 
 The packet's historical CDC URL
 (https://www.cdc.gov/nchs/data/icd/Topic-packet-Sept-2018.pdf)
-returned the CDC "Page Not Found" page when retrieved on 2026-12-03;
-the packet's content is corroborated by the FY2020 tabular addenda,
-which implement its tabular modifications verbatim (checksummed in
-`../source-manifest.tsv`). A live copy of the packet is a retrieval
-task for this archive.
+returned the CDC "Page Not Found" page when retrieved on 2026-12-03.
+Archived copies of both the March 2018 and September 2018 packets
+have since been retrieved (CDC archive mirror and Wayback Machine,
+byte-identical for September) and are analyzed with full page
+references in `../coding-proposals/2018-eds-subtype-proposal.md`;
+checksums are recorded in `../source-manifest.tsv` (SRC-09, SRC-10).
