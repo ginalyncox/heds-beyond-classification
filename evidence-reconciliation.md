@@ -1,0 +1,5 @@
+# BC-008 — Evidence reconciliation
+
+2026-12-03. Reviewed repository manuscript v0.3, evidence register, historical comparison and proposed historical FOIA. Repository reports are not independent verification of underlying sources. Direct retrieval attempts for https://doi.org/10.3389/fpubh.2024.1365712 , https://www.ehlers-danlos.com/icd-codes/ and https://doi.org/10.1002/ajmg.c.70056 failed. Prior verification labels must be treated as provisional pending source audit. No numerical expenditure or funding claim newly verified here.
+
+Priority audit: verify bibliographic identity and tables for BC-003; inspect 2018 packets and FY2027 files archived by Muse; inspect full 2026 article and disclosures; verify financial returns and policy versions; validate Oregon pilot. Separate source retrieval, extraction, independent review and interpretation. Record contradictory evidence and unavailable sources. Historical FOIA draft reviewed but not authorized or submitted. CDC portal confirmation recorded in register, agency acknowledgment pending. No post-transition outcome established.
