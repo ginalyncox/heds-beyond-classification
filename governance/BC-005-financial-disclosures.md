@@ -1,0 +1,8 @@
+# BC-005 — Financial disclosures
+2026-12-03. Preliminary document appraisal, not audit.
+
+US entity EIN 38-2813140. ProPublica IRS-derived summary https://projects.propublica.org/nonprofits/organizations/382813140 reports FY2025 revenue $9,604,145, expenses $9,439,617, net assets $7,843,506, contributions $8,845,686. FY2025 filed June 23 2026. FY2023 Form 990 Part VII B (IRS object 202432069349300508, accessible via same index) reports Avalere Health LLC $160,000 and S-3 Group $180,000 for health policy services. This establishes paid engagements, not specific contract scope or influence.
+
+Society 2025 US impact report p42 https://www.ehlers-danlos.com/wp-content/uploads/2026/08/Impact_Report_US_2025.pdf#page=42 reports corporate income $1,060,013, individual donations $7,649,786, grants $50,000, events $719,276, other $478,126, total $9,957,201; Road to 2026 expenses $258,732. Report total differs from Form 990; reconcile accounting scope and basis before combining. No donor-to-program linkage established. Public charity donor identities are generally not publicly required on Schedule B; absence of names is not evidence of concealment. No insurer donor identified by these sources. No improper influence established.
+
+Next: inspect full returns and schedules, audited statements, corporate sponsor disclosures, contractor scope and lobbying disclosures. Separate entity boundaries, reporting periods and restricted funds. Source retrieval: web search December 3 2026; 2023 contractor table and impact report page excerpt inspected, not complete returns. Society inquiry sent Dec 3; response pending.
