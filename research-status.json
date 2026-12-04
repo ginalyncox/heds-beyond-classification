@@ -1,0 +1,35 @@
+{
+  "updated": "2026-12-04",
+  "studies": [
+    {
+      "id": "governance",
+      "title": "Classification and governance",
+      "status": "Protocol development"
+    },
+    {
+      "id": "economics",
+      "title": "Healthcare economics",
+      "status": "Feasibility and reconciliation"
+    },
+    {
+      "id": "coverage",
+      "title": "Coding and coverage",
+      "status": "Provisional document analysis"
+    },
+    {
+      "id": "continuity",
+      "title": "Continuity of care",
+      "status": "Proposed instruments; limited pilot"
+    }
+  ],
+  "milestones": [
+    {
+      "date": "2026-12-03",
+      "description": "Economic clarification inquiry initiated; founding protocol established."
+    },
+    {
+      "date": "2026-12-04",
+      "description": "Public research pages and resource navigation added."
+    }
+  ]
+}
