@@ -2,7 +2,7 @@
 
 ## The Clinical, Economic, and Administrative Consequences of Reclassifying Hypermobile Ehlers-Danlos Syndrome
 
-Independent research project initiated December 3, 2026 by Gina Lyn Cox. Companion to [Toxic Zebra](https://github.com/ginalyncox/heds-developmental-origins).
+Independent research project initiated December 3, 2026 by Gina Lyn Cox. ORCID: [0009-0001-7792-3052](https://orcid.org/0009-0001-7792-3052). Companion to [Toxic Zebra](https://github.com/ginalyncox/heds-developmental-origins).
 
 Purpose: investigate diagnostic governance, healthcare economics, coding, reimbursement and continuity of care. Neither misconduct nor institutional neutrality is presumed. Biological similarity does not justify restricting medically necessary care.
 

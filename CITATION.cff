@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite this independent research project."
+title: "Beyond Classification: The Clinical, Economic, and Administrative Consequences of Reclassifying Hypermobile Ehlers-Danlos Syndrome"
+authors:
+  - family-names: Cox
+    given-names: Gina Lyn
+    orcid: "https://orcid.org/0009-0001-7792-3052"
+date-released: 2026-12-03
+repository-code: "https://github.com/ginalyncox/heds-beyond-classification"
+type: article

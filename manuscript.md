@@ -1,6 +1,6 @@
 # Beyond Classification
 ## The Clinical, Economic, and Administrative Consequences of Reclassifying Hypermobile Ehlers-Danlos Syndrome
-Gina Lyn Cox — Independent Researcher | December 3, 2026 | Draft 0.8 — Oregon Phase A incorporated; source verification pending
+Gina Lyn Cox — Independent Researcher · ORCID: [0009-0001-7792-3052](https://orcid.org/0009-0001-7792-3052) | December 3, 2026 | Draft 0.8 — Oregon Phase A incorporated; source verification pending
 
 ## Abstract
 Diagnostic classifications serve clinical, scientific and administrative functions that need not align. This policy research framework examines how proposed changes to hEDS and HSD terminology may affect diagnostic continuity, reimbursement and access to care. It distinguishes scientific rationale, coding implementation, payer policy and actual patient outcomes. No causal financial influence or post-transition outcome is established. A longitudinal document-based evaluation is proposed. A completed preliminary Oregon Medicaid document pilot found zero discordant direct funded-line pairings among nine evaluable selected procedures, with three not evaluable; a secondary document analysis identified uneven mitigation of diagnosis funding differences through alternative eligibility mechanisms. These findings do not establish actual coverage outcomes.
