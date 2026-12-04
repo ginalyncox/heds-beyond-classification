@@ -1,9 +1,9 @@
 # Beyond Classification
 ## The Clinical, Economic, and Administrative Consequences of Reclassifying Hypermobile Ehlers-Danlos Syndrome
-Gina Lyn Cox — Independent Researcher | December 3, 2026 | Draft 0.6 — evidence reconciliation pending
+Gina Lyn Cox — Independent Researcher | December 3, 2026 | Draft 0.7 — Oregon pilot incorporated; evidence reconciliation pending
 
 ## Abstract
-Diagnostic classifications serve clinical, scientific and administrative functions that need not align. This policy research framework examines how proposed changes to hEDS and HSD terminology may affect diagnostic continuity, reimbursement and access to care. It distinguishes scientific rationale, coding implementation, payer policy and actual patient outcomes. No causal financial influence or post-transition outcome is established. A longitudinal document-based evaluation is proposed.
+Diagnostic classifications serve clinical, scientific and administrative functions that need not align. This policy research framework examines how proposed changes to hEDS and HSD terminology may affect diagnostic continuity, reimbursement and access to care. It distinguishes scientific rationale, coding implementation, payer policy and actual patient outcomes. No causal financial influence or post-transition outcome is established. A longitudinal document-based evaluation is proposed. A completed preliminary Oregon Medicaid document pilot found zero discordant direct funded-line pairings among nine evaluable selected procedures, with three not evaluable; a separate ancillary eligibility mechanism warrants further investigation. These findings do not establish actual coverage outcomes.
 
 ## Introduction
 A change in clinical nomenclature does not automatically change a billing code, a benefit contract or a patient's medical needs. Conversely, administrative implementation can produce consequences independent of scientific intent. The companion Beyond Genetics project examines biological mechanisms; this investigation examines institutional consequences.
@@ -38,13 +38,23 @@ The Society's [coding statement](https://www.ehlers-danlos.com/icd-codes/) ident
 
 ## Preliminary payer policy framework
 
-The supporting baseline reports describe potential differences in diagnosis placement, functional eligibility, maintenance therapy and documentation across selected federal and state programs. These are candidate findings pending independent primary-source audit. Oregon's proposed concurrent benefit reform is a candidate alternative explanation for changes in access; the prespecified procedure-pairing pilot remains pending. No patient-level effect is established.
+The supporting baseline reports describe potential differences in diagnosis placement, functional eligibility, maintenance therapy and documentation across selected federal and state programs. These are candidate findings pending independent primary-source audit. Oregon's concurrent benefit restructuring is a separate policy intervention and a candidate alternative explanation for future changes in access. No patient-level effect is established.
+
+### Completed Oregon Medicaid pilot (BC-006.5)
+
+The provisionally accepted and frozen [analysis report](regulatory/oregon/analysis-report.md) describes the October 1, 2026 adopted Prioritized List, funded through line 470. Q79.62 is placed on funded line 141 and M35.7 on unfunded line 639. Of twelve purposively selected procedures, nine PT/OT codes share neither diagnosis line and three (93306, K0005, K0008) lack line placement. The prespecified endpoint is 0/9 discordant funded-line pairings; classifications are both 0, hEDS only 0, HSD only 0, neither 9, unknown 3. This is not a population estimate, denial rate or finding of equivalent overall coverage.
+
+The report separately identifies K0005 and K0008 in ancillary Group 6060, whose reported rule links medically appropriate ancillary care to a funded condition or covered diagnostic workup. The two diagnosis codes differ in funded-condition status. This is a potential eligibility mechanism outside the frozen pairing endpoint, not a determination that a particular member qualifies or is denied. The report also identifies diagnostic and manifestation-based provisions, rehabilitation criteria and age/eligibility-specific protections. [BC-006.7](regulatory/oregon/bc-006.7-alternative-coverage-mechanisms.md) Phase A is underway as reported; its findings are not incorporated here.
+
+The published January 2027 structure moves Q79.62 to line 133 and M35.7 to line 176 (Evaluation and Medical Management). The adopting order and diagnostic/management procedure files remain outstanding in the inspected report; no 2026 funding cutoff is applied to 2027. The Oregon benefit restructuring is not the proposed hEDS/HSD diagnostic transition. Phase B remains gated on the outstanding documents.
+
+An inquiry to OHA/HERC was sent December 3, 2026 seeking clarification of eligibility and authorization continuity; acknowledgment pending as reported. See [policy brief](policy-briefs/oregon-medicaid-2026.md). The [proposed continuity framework](manuscripts/BC-013-protecting-patients.md) is a separate methodological paper, not evidence of safeguard effectiveness.
 
 ## Proposed outcomes
 Primary document-level outcome: change in explicit eligibility or documentation requirements for matched payer policies. Secondary outcomes: code availability, continuity provisions, appeals procedures and transparency of governance. Patient-level outcomes require suitable data, privacy safeguards and appropriate ethics review. No causal effect estimate is proposed from documents alone.
 
 ## Limitations
-The evidence register is incomplete. Alternate indexed publisher/PMC retrieval subsequently confirmed expenditure Tables 5 and 7 and the Society coding statement. Steering Committee bibliographic metadata confirmed through NCBI MedGen; full article and remaining primary-source audits pending. The historical comparison was reviewed as a repository report, not as an independent reading of its cited primary documents. Baseline sources and quantitative claims require independent primary-source verification. The transition is prospective; no post-transition conclusions can yet be drawn. This is a protocol-informed perspective draft, not a completed systematic review or empirical study.
+The evidence register is incomplete. Earlier project notes report indexed publisher/PMC and organizational source retrieval; independent verification of those claims and full source review remain pending. The Oregon pilot is incorporated from the repository analysis report, not an independent rerun or source-checksum audit. The historical comparison was reviewed as a repository report, not as an independent reading of its cited primary documents. Baseline sources and quantitative claims require independent primary-source verification. The transition is prospective; no post-transition conclusions can yet be drawn. This is a protocol-informed perspective draft, not a completed systematic review or empirical study.
 
 ## Conclusion
 Diagnostic reform should be evaluated for scientific merit and administrative consequences independently. Transparent coding plans, continuity safeguards and monitoring of access are reasonable policy objectives regardless of the eventual terminology.
