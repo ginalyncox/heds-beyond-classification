@@ -70,3 +70,6 @@ Protocol: `oregon-pairing-protocol.md` (saved first, before any acquisition).
 `pairing-results.tsv` from the acquired sources and prints the summary
 counts. Run 2026-12-03: classifications {both: 0, hEDS only: 0, HSD only: 0,
 neither: 9, unknown: 3}; evaluable 9; discordant 0 (0.0%).
+
+## Attempt history (recorded 2026-12-03 at the requester's direction)
+A first attempt at this analysis was terminated without recoverable outputs: it ended without delivering results and its temporary scratch files were lost. It produced no findings and is not a completed analysis. The analysis documented in this log is the restarted run, executed under the same prespecified protocol (baseline/insurance-policies/oregon-pairing-protocol.md) with all sources, checksums, logs, intermediate datasets, scripts, and validation results preserved in durable workspace storage (~/workspace/bc-oregon/). No procedure codes or analytical criteria were changed in response to any preliminary findings.
