@@ -108,3 +108,16 @@ paper]**.
   control. (3) The content of the 2018 public comments, which drove
   the only documented mid-course correction in the 2018 process and
   remain unretrieved (see the companion case study, §7).
+
+## 4. Additional dimension (added 2026-12-03 at the requester's direction): longitudinal research continuity
+
+Diagnostic identifiers are research infrastructure. Changing them — splitting one code into several, merging several into one, or renaming the underlying disorder — has consequences that persist for decades in data that were collected under the earlier scheme. This dimension is recorded for both episodes; it is an analytical dimension of this case study, not a claim about any actor's intent.
+
+| Aspect | 2018 coding proposal (Q79.6 → Q79.60–Q79.69) | December 2026 classification recommendation |
+|---|---|---|
+| Registries | Subtype-specific codes make registry ascertainment code-based for the first time; cases recorded before October 1, 2019 under the single parent code Q79.6 cannot be retrospectively subtyped from claims or registry extracts alone | If the unified spectrum disorder receives new coding, registry cohorts assembled under Q79.62 (hEDS) and M35.7 (HSD) would need a documented crosswalk; without one, longitudinal registry follow-up breaks at the transition |
+| Claims research | Enables type-specific utilization and cost studies (an explicit March 2018 objective); creates a hard series break at FY2020 — pre-2020 "EDS" claims are not comparable to post-2020 subtype claims without aggregation back to the parent category | A merger of hEDS/HSD coding would end the Q79.62-vs-M35.7 comparison series that the 2018 split created; studies spanning the change must either aggregate to the combined category or model the break explicitly |
+| Cohort ascertainment | Improves specificity of case finding for the hypermobile type (dedicated code vs. a shared hypermobility-syndrome code, M35.7, that also captures non-EDS hypermobility) | Ascertainment criteria change with the classification itself: a unified disorder with new diagnostic criteria (expected 2027) means pre- and post-change cohorts are ascertained under different rules, confounding temporal comparisons independently of any coding change |
+| Historical comparability | The packets do not address backward comparability or crosswalk publication (not addressed in the source) | The Society's FAQ addresses diagnosis validity for individuals (existing diagnoses stand) but, in the sources retrieved, does not publish a research crosswalk or comparability guidance (not addressed in the source) |
+
+Analytical note: the 2018 episode illustrates the general pattern — a coding refinement that is administratively beneficial (finer ascertainment) is simultaneously a longitudinal cost (a series break). Any future coding implementation of the 2026 classification will present the same trade-off in the opposite direction (merger rather than split). Preserving both the superseded and successor identifiers, with published crosswalks and effective dates, is the standard mitigation; whether one is published is a verifiable fact this project will record when an implementing coding proposal appears.
