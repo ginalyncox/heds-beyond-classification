@@ -1,3 +1,6 @@
+---
+title: Neuro H-MAP — clinical framework and informatics reference
+---
 # Neuro H-MAP — clinical framework and informatics reference
 December 4, 2026
 
